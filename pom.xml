@@ -6,17 +6,15 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.1</version>
+		<version>4.2.0</version>
 		<relativePath /> <!-- lookup parent from repository --> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>fr.insee</groupId>
 	<artifactId>edt-management-api</artifactId>
-	<version>0.7.0</version>
+	<version>0.7.1</version>
 	<name>edt-management</name>
 	<description>EDT management API</description>
 	<properties>
-		<!--Overwrite Spring managed dependencies to fix CVE -->
-        <tomcat.version>11.0.25</tomcat.version>
 		<!-- Other properties -->
 		<lombok.version>1.18.46</lombok.version>
 		<jacoco.version>0.8.15</jacoco.version>
